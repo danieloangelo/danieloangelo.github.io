@@ -1,2 +1,3 @@
 User-agent: *
-Sitemap: https://danieloangelo.github.io/
+Allow: /
+Sitemap: https://danieloangelo.github.io/sitemap.xml
