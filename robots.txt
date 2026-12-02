@@ -1,3 +1,2 @@
 User-agent: *
-
-Sitemap: https://danieloangelo.github
+Sitemap: https://danieloangelo.github.io/
